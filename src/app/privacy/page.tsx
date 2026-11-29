@@ -1,16 +1,27 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — YouTube Creator Toolkit Pro",
+  title: "Privacy Policy",
   description: "Privacy Policy for YouTube Creator Toolkit Pro. Learn how we handle information, cookies, and API keys.",
   alternates: { canonical: "/privacy" },
 };
 
 export default function PrivacyPage() {
-  const lastUpdated = "July 2025";
+  const lastUpdated = "November 2026";
+  const privacyJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: "Privacy Policy | YouTube Creator Toolkit Pro",
+    description: metadata.description,
+    url: "https://freeyoutubetools.com/privacy",
+  };
 
   return (
     <div className="min-h-screen py-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(privacyJsonLd) }}
+      />
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-8">
         <div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-foreground mb-2">Privacy Policy</h1>

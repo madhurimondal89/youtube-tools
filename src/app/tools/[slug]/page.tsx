@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!tool) return {};
 
   const title = tool.name;
-  const description = `${tool.description} Free, fast, no login required. Works with any YouTube URL.`;
+  const description = `${tool.description} Free, fast, and no signup required.`;
   const url = `${APP_URL}/tools/${slug}`;
 
   return {

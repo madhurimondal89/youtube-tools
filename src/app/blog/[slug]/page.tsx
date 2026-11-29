@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const url = `${APP_URL}/blog/${slug}`;
 
   return {
-    title: post.title,
+    title: { absolute: post.title },
     description: post.excerpt,
     alternates: { canonical: `/blog/${slug}` },
     openGraph: {
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       url,
       type: "article",
       publishedTime: post.date,
-      modifiedTime: post.date,
+      modifiedTime: post.dateModified,
       images: [
         {
           url: "/og-image.png",
@@ -65,9 +65,9 @@ export default async function BlogPostPage({ params }: PageProps) {
     description: post.excerpt,
     image: `${APP_URL}/og-image.png`,
     author: {
-      "@type": "Organization",
-      name: "YouTube Creator Toolkit Pro",
-      url: APP_URL,
+      "@type": "Person",
+      name: "Madhuri Mondal",
+      url: `${APP_URL}/about`,
     },
     publisher: {
       "@type": "Organization",
@@ -79,7 +79,7 @@ export default async function BlogPostPage({ params }: PageProps) {
       },
     },
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.dateModified,
     mainEntityOfPage: `${APP_URL}/blog/${post.slug}`,
   };
 

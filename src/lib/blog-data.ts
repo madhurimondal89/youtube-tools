@@ -4,6 +4,7 @@ export interface BlogPost {
   excerpt: string;
   category: string;
   date: string;
+  dateModified: string;
   readTime: string;
   relatedTool: {
     name: string;
@@ -20,11 +21,12 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: "how-to-monetize-youtube-channel-2025",
-    title: "How to Monetize Your YouTube Channel in 2025 (Complete Blueprint)",
+    title: "How to Monetize Your YouTube Channel in 2026",
     excerpt:
       "Complete guide to YouTube Partner Program requirements, eligibility, RPM metrics, and how to maximize your ad revenue.",
     category: "Monetization",
     date: "2025-07-20",
+    dateModified: "2026-11-29",
     readTime: "8 min read",
     relatedTool: {
       name: "Monetization Eligibility Checker",
@@ -35,7 +37,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         heading: "1. The Current YouTube Partner Program (YPP) Thresholds",
         paragraphs: [
-          "Monetizing a YouTube channel in 2025 has become more accessible with YouTube's tiered Partner Program. There are two primary tiers for creators aiming to turn their video production into sustainable income.",
+          "Monetizing a YouTube channel in 2026 has become more accessible with YouTube's tiered Partner Program. There are two primary tiers for creators aiming to turn their video production into sustainable income.",
           "Tier 1 (Fan Funding & Features): Requires 500 subscribers, 3 valid public uploads in the last 90 days, and either 3,000 public watch hours in the past 12 months or 3 million Shorts views in the last 90 days. This unlocks Super Thanks, Super Chats, Channel Memberships, and YouTube Shopping.",
           "Tier 2 (Full Ad Revenue Sharing): Requires 1,000 subscribers and either 4,000 public watch hours over 12 months or 10 million valid Shorts views over 90 days. This unlocks full ad revenue from long-form videos and Shorts feed ads.",
         ],
@@ -45,7 +47,7 @@ export const BLOG_POSTS: BlogPost[] = [
         ],
       },
       {
-        heading: "2. Understanding RPM vs. CPM in 2025",
+        heading: "2. Understanding RPM vs. CPM in 2026",
         paragraphs: [
           "Many creators confuse CPM (Cost Per Mille) with RPM (Revenue Per Mille). CPM is what advertisers pay YouTube for every 1,000 ad impressions, while RPM is what you actually earn per 1,000 total video views after YouTube takes its 45% platform share.",
           "Niches like Personal Finance, Technology, SaaS, and Real Estate command RPMs from $12 to $35+, while gaming, entertainment, and comedy typically hover between $1.50 and $4.00.",
@@ -61,11 +63,12 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "youtube-seo-guide-rank-higher",
-    title: "YouTube SEO Guide: How to Rank Higher and Dominate Search in 2025",
+    title: "YouTube SEO Guide: Rank Higher in Search (2026)",
     excerpt:
       "Master YouTube SEO with our step-by-step guide covering keyword research, click-worthy titles, video descriptions, and engagement signals.",
     category: "SEO",
     date: "2025-07-15",
+    dateModified: "2026-11-29",
     readTime: "12 min read",
     relatedTool: {
       name: "YouTube SEO Score & Audit",
@@ -74,7 +77,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     content: [
       {
-        heading: "1. The 2025 YouTube Search Algorithm Explained",
+        heading: "1. The 2026 YouTube Search Algorithm Explained",
         paragraphs: [
           "YouTube is the world's second largest search engine. The ranking algorithm prioritizes two primary metrics: Search Intent Relevance and Viewer Satisfaction (Click-Through Rate + Average Percentage Viewed).",
           "Keyword stuffing no longer works. Modern ranking is driven by semantic understanding of your video's audio transcript, closed captions, and user behavior after clicking.",
@@ -94,11 +97,12 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "best-thumbnail-practices-ctr",
-    title: "Best Thumbnail Practices to Boost Your CTR Beyond 10%",
+    title: "Best Thumbnail Practices to Boost CTR Beyond 10%",
     excerpt:
       "Learn what makes a great YouTube thumbnail and how to design visual assets that command attention in crowded recommendation feeds.",
     category: "Growth",
     date: "2025-07-10",
+    dateModified: "2026-11-29",
     readTime: "6 min read",
     relatedTool: {
       name: "Thumbnail Contrast & Readability Checker",
@@ -121,15 +125,16 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "youtube-earnings-calculator-guide",
-    title: "How Much Money Does YouTube Pay Per 1,000 Views in 2025?",
+    title: "How Much Does YouTube Pay Per 1,000 Views? (2026)",
     excerpt:
       "A deep dive into YouTube RPM, CPM, niche multipliers, and what factors dictate your actual take-home earnings per million views.",
     category: "Earnings",
     date: "2025-07-05",
+    dateModified: "2026-11-29",
     readTime: "10 min read",
     relatedTool: {
       name: "YouTube Money & Earnings Calculator",
-      slug: "youtube-money-calculator",
+      slug: "earnings-calculator",
       desc: "Calculate estimated monthly and annual revenue based on views and niche RPM.",
     },
     content: [
@@ -144,11 +149,12 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "youtube-shorts-growth-strategy",
-    title: "YouTube Shorts Growth Strategy: The Ultimate Playbook for 2025",
+    title: "YouTube Shorts Growth Strategy Playbook (2026)",
     excerpt:
       "How to use YouTube Shorts to rapidly build subscriber momentum and systematically funnel viral short-form audiences to your long-form videos.",
     category: "Growth",
     date: "2025-06-28",
+    dateModified: "2026-11-29",
     readTime: "9 min read",
     relatedTool: {
       name: "AI Viral Shorts Script Generator",
@@ -167,11 +173,12 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "ai-tools-youtube-creators",
-    title: "Top AI Tools Every YouTube Creator Should Leverage in 2025",
+    title: "Top AI Tools for YouTube Creators in 2026",
     excerpt:
-      "From AI title generators to automatic chapter writers and voiceover scripting — streamline your entire production workflow.",
+      "From AI title generators to automatic chapter writers and voiceover scripting, simplify your entire production workflow.",
     category: "AI Tools",
     date: "2025-06-20",
+    dateModified: "2026-11-29",
     readTime: "7 min read",
     relatedTool: {
       name: "AI YouTube Video Title Generator",

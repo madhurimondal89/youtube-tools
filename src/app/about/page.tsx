@@ -10,8 +10,25 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
+  const aboutJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    name: "About YouTube Creator Toolkit Pro",
+    description: metadata.description,
+    url: "https://freeyoutubetools.com/about",
+    mainEntity: {
+      "@type": "Organization",
+      name: "YouTube Creator Toolkit Pro",
+      url: "https://freeyoutubetools.com",
+    },
+  };
+
   return (
     <div className="min-h-screen py-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutJsonLd) }}
+      />
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-12">
         {/* Hero */}
         <div className="text-center space-y-4">

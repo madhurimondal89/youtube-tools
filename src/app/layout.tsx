@@ -23,15 +23,6 @@ export const metadata: Metadata = {
   },
   description:
     "Free YouTube tools for creators — thumbnail downloader, channel analytics, monetization checker, AI title generator, earnings calculator and 60+ more tools.",
-  keywords: [
-    "youtube tools",
-    "youtube thumbnail downloader",
-    "youtube channel analytics",
-    "youtube monetization checker",
-    "youtube earnings calculator",
-    "youtube tags extractor",
-    "ai youtube tools",
-  ],
   authors: [{ name: "YouTube Creator Toolkit Pro" }],
   creator: "YouTube Creator Toolkit Pro",
   openGraph: {

@@ -5,12 +5,12 @@ import { BLOG_POSTS } from "@/lib/blog-data";
 const APP_URL = process.env.NEXT_PUBLIC_APP_URL || "https://freeyoutubetools.com";
 
 export const metadata: Metadata = {
-  title: "Creator Blog — YouTube Tips & Growth Guides",
+  title: "Creator Blog: YouTube Tips & Growth Guides",
   description:
     "Free YouTube creator tutorials, monetization strategies, SEO blueprints, and thumbnail optimization tips to grow your channel.",
   alternates: { canonical: "/blog" },
   openGraph: {
-    title: "Creator Blog — YouTube Tips & Growth Guides",
+    title: "Creator Blog: YouTube Tips & Growth Guides",
     description:
       "Free YouTube creator tutorials, monetization strategies, SEO blueprints, and thumbnail optimization tips.",
     url: `${APP_URL}/blog`,
@@ -42,8 +42,30 @@ const CATEGORY_COLORS: Record<string, string> = {
 };
 
 export default function BlogPage() {
+  const blogCollectionJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Creator Blog: YouTube Tips & Growth Guides",
+    description: metadata.description,
+    url: `${APP_URL}/blog`,
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: BLOG_POSTS.length,
+      itemListElement: BLOG_POSTS.map((post, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: post.title,
+        url: `${APP_URL}/blog/${post.slug}`,
+      })),
+    },
+  };
+
   return (
     <div className="min-h-screen py-12">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(blogCollectionJsonLd) }}
+      />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h1 className="text-4xl font-bold mb-3">

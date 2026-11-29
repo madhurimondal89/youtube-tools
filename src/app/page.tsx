@@ -4,6 +4,7 @@ import { ToolsGrid } from "@/components/home/tools-grid";
 import { StatsSection } from "@/components/home/stats-section";
 import { FeaturedTools } from "@/components/home/featured-tools";
 import { HowItWorks } from "@/components/home/how-it-works";
+import { TOOLS } from "@/lib/tools-registry";
 
 export const metadata: Metadata = {
   title: "YouTube Creator Toolkit Pro — 60+ Free YouTube Tools",
@@ -62,6 +63,29 @@ const websiteJsonLd = {
         },
         "query-input": "required name=search_term_string",
       },
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${APP_URL}/#webpage`,
+      url: APP_URL,
+      name: "YouTube Creator Toolkit Pro — 60+ Free YouTube Tools",
+      isPartOf: { "@id": `${APP_URL}/#website` },
+      about: { "@id": `${APP_URL}/#organization` },
+      description:
+        "60+ Pro YouTube tools for creators — AI script writer, tag extractor, SEO audit, monetization checker, HD thumbnail downloader, and revenue calculators.",
+    },
+    {
+      "@type": "ItemList",
+      name: "Featured YouTube Creator Tools",
+      numberOfItems: 6,
+      itemListElement: TOOLS.filter((t) => t.popular && !t.comingSoon)
+        .slice(0, 6)
+        .map((tool, index) => ({
+          "@type": "ListItem",
+          position: index + 1,
+          name: tool.name,
+          url: `${APP_URL}/tools/${tool.slug}`,
+        })),
     },
   ],
 };

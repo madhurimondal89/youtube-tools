@@ -1,16 +1,27 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms of Service — YouTube Creator Toolkit Pro",
+  title: "Terms of Service",
   description: "Terms and conditions governing the use of YouTube Creator Toolkit Pro web utilities.",
   alternates: { canonical: "/terms" },
 };
 
 export default function TermsPage() {
-  const lastUpdated = "July 2025";
+  const lastUpdated = "November 2026";
+  const termsJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: "Terms of Service | YouTube Creator Toolkit Pro",
+    description: metadata.description,
+    url: "https://freeyoutubetools.com/terms",
+  };
 
   return (
     <div className="min-h-screen py-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(termsJsonLd) }}
+      />
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-8">
         <div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-foreground mb-2">Terms of Service</h1>

@@ -8,8 +8,30 @@ export const metadata: Metadata = {
 };
 
 export default function ContactPage() {
+  const contactJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    name: "Contact YouTube Creator Toolkit Pro",
+    description: metadata.description,
+    url: "https://freeyoutubetools.com/contact",
+    mainEntity: {
+      "@type": "Organization",
+      name: "YouTube Creator Toolkit Pro",
+      url: "https://freeyoutubetools.com",
+      contactPoint: {
+        "@type": "ContactPoint",
+        email: "support@freeyoutubetools.com",
+        contactType: "customer support",
+      },
+    },
+  };
+
   return (
     <div className="min-h-screen py-16">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(contactJsonLd) }}
+      />
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 space-y-10">
         <div className="text-center space-y-3">
           <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-foreground">

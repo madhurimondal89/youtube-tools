@@ -1,0 +1,87 @@
+# YouTube Creator Toolkit Pro — Complete Platform Index (freeyoutubetools.com)
+
+> 60+ free browser-based utilities for YouTube creators: SEO audits, AI scriptwriting, 4K thumbnail inspection, transcript extraction, channel analytics, and revenue calculators. No login or subscription required.
+
+## All Creator Tools (62)
+
+- [YouTube Video Downloader](https://freeyoutubetools.com/tools/youtube-video-downloader): High-speed 1080p and 4K video downloader engine launching soon on our dedicated high-speed subdomain.
+- [YouTube Audio / MP3 Extractor](https://freeyoutubetools.com/tools/audio-extractor): Crystal-clear 320kbps MP3 audio extractor engine launching soon on our dedicated high-speed subdomain.
+- [YouTube Thumbnail Downloader (4K/HD)](https://freeyoutubetools.com/tools/thumbnail-downloader): Download ultra-high resolution (1280x720 & MaxRes 4K) YouTube video thumbnails in pristine quality.
+- [Captions & Subtitle Downloader (SRT/VTT)](https://freeyoutubetools.com/tools/subtitle-downloader): Extract and download multi-language video transcripts, closed captions, and subtitles in SRT, VTT, or plain text.
+- [Channel Banner HD Downloader](https://freeyoutubetools.com/tools/banner-downloader): Download full resolution channel header banners (2560x1440) for TV, desktop, and mobile inspection.
+- [Channel Avatar / Logo Downloader](https://freeyoutubetools.com/tools/profile-picture-downloader): Download high-resolution 800x800 profile pictures and logos from any YouTube creator channel.
+- [Video Clip & Segment Builder](https://freeyoutubetools.com/tools/video-clip-cutter): Generate custom timestamped start-to-end loop links and embed clips for presentations and sharing.
+- [AI Full Video Script Writer](https://freeyoutubetools.com/tools/ai-script-writer): Generate structured, engaging 5-15 minute YouTube video scripts with visual cues, transitions, and pacing.
+- [AI Viral Shorts / Reels Script](https://freeyoutubetools.com/tools/ai-shorts-script): Write high-retention 30-to-60 second Shorts scripts with dopamine-triggering hooks and fast-paced narratives.
+- [AI Viral Title Generator (High CTR)](https://freeyoutubetools.com/tools/ai-title-generator): Generate click-worthy, psychology-driven YouTube titles crafted to maximize Click-Through Rate (CTR).
+- [AI First 5 Seconds Hook Generator](https://freeyoutubetools.com/tools/ai-hook-generator): Craft irresistible opening hooks that stop viewers from clicking off in the critical first 5 seconds.
+- [AI Video Description Generator](https://freeyoutubetools.com/tools/ai-description-generator): Generate SEO-optimized video descriptions packed with keywords, timestamps, social links, and CTAs.
+- [AI Niche Video Idea Generator](https://freeyoutubetools.com/tools/content-idea-generator): Never run out of content! Brainstorm 20+ viral, evergreen, and trending video concepts tailored to your niche.
+- [AI Timestamps & Chapter Generator](https://freeyoutubetools.com/tools/ai-chapter-generator): Auto-generate clean, YouTube-ready timestamp chapters with descriptive headers for maximum viewer navigation.
+- [AI Call-to-Action & Outro Generator](https://freeyoutubetools.com/tools/ai-cta-generator): Generate natural, non-annoying call-to-action scripts for subscriptions, newsletter signups, and sponsors.
+- [AI Community Post & Poll Creator](https://freeyoutubetools.com/tools/ai-community-post): Write engaging YouTube Community tab updates, behind-the-scenes teasers, and interactive viewer polls.
+- [AI Pinned Comment Generator](https://freeyoutubetools.com/tools/ai-pinned-comment): Craft high-engagement pinned comments that trigger lively discussions, questions, and affiliate clicks.
+- [AI Story Arc & Beat Sheet Outliner](https://freeyoutubetools.com/tools/ai-storyline-outliner): Structure your video using cinematic storytelling techniques, tension curves, and narrative pacing.
+- [AI Trend & Viral Angle Predictor](https://freeyoutubetools.com/tools/ai-trend-predictor): Identify emerging conversational trends, contrarian angles, and upcoming search spikes in your niche.
+- [AI Video Bullet Summarizer](https://freeyoutubetools.com/tools/ai-video-summarizer): Summarize any lengthy YouTube video or lecture into concise bullet points, key takeaways, and action items.
+- [AI Long Video to 5 Shorts Repurposer](https://freeyoutubetools.com/tools/ai-repurpose-script): Turn 1 long-form YouTube video into 5 micro-scripts optimized for Shorts, TikTok, and Instagram Reels.
+- [AI Brand Sponsorship Pitch Email](https://freeyoutubetools.com/tools/ai-sponsorship-pitch): Generate persuasive, professional brand outreach emails and media kit pitches to secure paid sponsorships.
+- [AI Video Q&A / FAQ Generator](https://freeyoutubetools.com/tools/ai-faq-generator): Anticipate top viewer questions and auto-generate comprehensive FAQ sections for your video description.
+- [AI Voiceover & Narration Script](https://freeyoutubetools.com/tools/ai-voiceover-script): Generate conversational, natural voiceover scripts with phonetic pronunciations and breathing pauses.
+- [AI Multilingual Title & Metadata](https://freeyoutubetools.com/tools/ai-multilingual-translator): Translate video titles and descriptions into Spanish, Hindi, German, Japanese, and 15+ languages for global reach.
+- [YouTube Tag Extractor (Competitor Tags)](https://freeyoutubetools.com/tools/tags-extractor): Extract hidden SEO tags and ranking keywords used by top-performing competitor videos in one click.
+- [YouTube Tag Generator & Recommender](https://freeyoutubetools.com/tools/ai-tags-generator): Generate high-traffic, highly relevant YouTube tags tailored to boost video search discoverability.
+- [100-Point Video SEO Audit & Score](https://freeyoutubetools.com/tools/seo-score-checker): Audit any YouTube video's title length, description density, tags, thumbnail quality, and captions.
+- [Viral YouTube Hashtag Generator](https://freeyoutubetools.com/tools/ai-hashtag-generator): Find the most viral and trending hashtags for long videos and Shorts to maximize algorithmic reach.
+- [Competitor Tag Comparison Tool](https://freeyoutubetools.com/tools/competitor-tag-comparator): Compare the tags of two competing videos side-by-side to find missing keywords and search gaps.
+- [Channel Keywords & Topic Extractor](https://freeyoutubetools.com/tools/channel-keywords-extractor): Extract channel-level default keywords and categorization tags from any creator profile.
+- [Raw Video Metadata & Schema Inspector](https://freeyoutubetools.com/tools/video-metadata-viewer): Inspect complete JSON metadata including publication timestamps, category IDs, tags, and license types.
+- [Description Keyword Density Checker](https://freeyoutubetools.com/tools/keyword-density-checker): Analyze keyword frequency and density in your video description to prevent keyword stuffing penalties.
+- [AI All-in-One Video SEO Fixer](https://freeyoutubetools.com/tools/ai-seo-optimizer): Input any URL or draft title to get an instantly optimized title, rewrite, tag cluster, and search score.
+- [Exact Upload Date & Timestamp Finder](https://freeyoutubetools.com/tools/upload-date-finder): Discover the exact second and UTC timezone when any YouTube video was published or scheduled.
+- [YouTube Feed & Search Preview Mockup](https://freeyoutubetools.com/tools/thumbnail-previewer): Test how your thumbnail and title look in real YouTube desktop, mobile feed, dark mode, and search results.
+- [YouTube Channel Monetization Checker](https://freeyoutubetools.com/tools/monetization-checker): Check if any YouTube channel is monetized and eligible for AdSense / YouTube Partner Program (YPP).
+- [Complete Channel Analytics & Audit](https://freeyoutubetools.com/tools/channel-analytics): Get deep metrics on subscriber counts, lifetime views, video totals, and growth benchmarks.
+- [Playlist Total Duration & Time Calculator](https://freeyoutubetools.com/tools/playlist-analyzer): Calculate total playback time, average video length, and playback speed durations (1.25x, 1.5x, 2x).
+- [Shorts Engagement & Performance Analyzer](https://freeyoutubetools.com/tools/shorts-analyzer): Calculate likes-to-view ratios, comment density, and retention virality metrics on YouTube Shorts.
+- [AI Comment Sentiment Analysis](https://freeyoutubetools.com/tools/comment-sentiment): Analyze hundreds of comments using AI to detect positive sentiment, criticism, and fan enthusiasm.
+- [YouTube Comment Search & Export](https://freeyoutubetools.com/tools/comment-finder): Search, filter, and export comments by keyword, top likes, questions, or timestamps.
+- [Video Engagement Rate Calculator](https://freeyoutubetools.com/tools/engagement-rate-calculator): Measure total engagement (likes + comments / views) and benchmark against channel averages.
+- [Channel Growth & Milestone Predictor](https://freeyoutubetools.com/tools/channel-growth-predictor): Forecast when your channel will hit 10K, 100K, or 1M subscribers based on current velocity.
+- [Competitor Channel Comparison Matrix](https://freeyoutubetools.com/tools/competitor-channel-compare): Compare 2 rival YouTube channels head-to-head across subscribers, total views, and video counts.
+- [YouTube AdSense Revenue Calculator](https://freeyoutubetools.com/tools/earnings-calculator): Estimate daily, monthly, and yearly YouTube AdSense revenue based on daily views and niche RPM rates.
+- [YouTube Shorts Revenue Calculator](https://freeyoutubetools.com/tools/shorts-revenue-calculator): Calculate estimated earnings from the YouTube Shorts Ad Revenue Sharing model ($0.03-$0.07 per 1K views).
+- [Sponsorship & Brand Deal Rate Calculator](https://freeyoutubetools.com/tools/sponsorship-rate-calculator): Calculate fair pricing for 30-60s integrated shoutouts, dedicated sponsored videos, and affiliate deals.
+- [YouTube CPM Calculator (Cost Per Mille)](https://freeyoutubetools.com/tools/cpm-calculator): Calculate Cost Per Mille from advertiser spend and impressions to audit ad performance.
+- [YouTube RPM Calculator (Revenue Per Mille)](https://freeyoutubetools.com/tools/rpm-calculator): Calculate your true creator earnings per 1,000 views after YouTube's 45% platform cut.
+- [4,000 Watch Hours Monetization Tracker](https://freeyoutubetools.com/tools/watch-time-4000-tracker): Track your progress toward the 4,000 watch hours required for YouTube Partner Program monetization.
+- [1,000 Subscribers Goal Timeline Calculator](https://freeyoutubetools.com/tools/sub-goal-calculator): Calculate how many daily subscribers and uploads you need to achieve your next subscriber goal.
+- [YouTube Affiliate Income Estimator](https://freeyoutubetools.com/tools/affiliate-revenue-calculator): Estimate commission revenue from Amazon Associates, software affiliate links, and description promos.
+- [Video Production ROI Calculator](https://freeyoutubetools.com/tools/video-roi-calculator): Calculate return-on-investment comparing editor/thumbnail designer costs against video lifetime revenue.
+- [Creator Digital Product / Course Sales Estimator](https://freeyoutubetools.com/tools/course-sales-estimator): Estimate revenue from launching an online course, preset pack, or Patreon community to your subscribers.
+- [One-Click Auto-Subscribe Link Generator](https://freeyoutubetools.com/tools/subscribe-link-generator): Generate direct links with `?sub_confirmation=1` that prompt viewers with a subscribe confirmation dialog.
+- [YouTube Giveaway & Comment Winner Picker](https://freeyoutubetools.com/tools/random-comment-picker): Pick fair and random contest winners from any video's comments with duplicate filter and keyword rules.
+- [Responsive Embed Code Generator](https://freeyoutubetools.com/tools/embed-generator): Generate clean, lazy-loaded, responsive HTML embed codes with custom player controls and privacy modes.
+- [YouTube URL Deconstructor & Inspector](https://freeyoutubetools.com/tools/url-parser): Deconstruct any YouTube URL into video ID, playlist ID, timestamp, clip ID, channel handle, and query strings.
+- [YouTube Channel RSS Feed Finder](https://freeyoutubetools.com/tools/youtube-rss-feed-finder): Extract the direct XML RSS feed URL for any YouTube channel to integrate into podcasts or Discord bots.
+- [Capitalize My Title](https://freeyoutubetools.com/tools/capitalize-my-title): Convert video titles to AP, Chicago, Title Case, UPPERCASE, and viral YouTube capitalization formats instantly.
+- [Word / Character Counter](https://freeyoutubetools.com/tools/word-character-counter): Real-time word, character, and sentence counter with YouTube 5,000 char description limit validator & speaking time estimator.
+
+## Creator Guides & Blog (6)
+
+- [How to Monetize Your YouTube Channel in 2025 (Complete Blueprint)](https://freeyoutubetools.com/blog/how-to-monetize-youtube-channel-2025): Complete guide to YouTube Partner Program requirements, eligibility, RPM metrics, and how to maximize your ad revenue.
+- [YouTube SEO Guide: How to Rank Higher and Dominate Search in 2025](https://freeyoutubetools.com/blog/monetization-checker): Master YouTube SEO with our step-by-step guide covering keyword research, click-worthy titles, video descriptions, and engagement signals.
+- [Best Thumbnail Practices to Boost Your CTR Beyond 10%](https://freeyoutubetools.com/blog/youtube-seo-audit): Learn what makes a great YouTube thumbnail and how to design visual assets that command attention in crowded recommendation feeds.
+- [How Much Money Does YouTube Pay Per 1,000 Views in 2025?](https://freeyoutubetools.com/blog/thumbnail-contrast-checker): A deep dive into YouTube RPM, CPM, niche multipliers, and what factors dictate your actual take-home earnings per million views.
+- [YouTube Shorts Growth Strategy: The Ultimate Playbook for 2025](https://freeyoutubetools.com/blog/youtube-money-calculator): How to use YouTube Shorts to rapidly build subscriber momentum and systematically funnel viral short-form audiences to your long-form videos.
+- [Top AI Tools Every YouTube Creator Should Leverage in 2025](https://freeyoutubetools.com/blog/ai-shorts-script): From AI title generators to automatic chapter writers and voiceover scripting — streamline your entire production workflow.
+
+## Core Pages
+
+- [Home](https://freeyoutubetools.com/)
+- [All Tools Directory](https://freeyoutubetools.com/tools)
+- [Creator Blog](https://freeyoutubetools.com/blog)
+- [About](https://freeyoutubetools.com/about)
+- [Contact](https://freeyoutubetools.com/contact)
+- [Privacy Policy](https://freeyoutubetools.com/privacy)
+- [Terms of Service](https://freeyoutubetools.com/terms)

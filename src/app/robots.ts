@@ -17,7 +17,7 @@ export default function robots(): MetadataRoute.Robots {
           "Amazonbot",
         ],
         allow: "/",
-        disallow: ["/api/", "/_next/"],
+        disallow: ["/api/"],
       },
     ],
     sitemap: `${APP_URL}/sitemap.xml`,
