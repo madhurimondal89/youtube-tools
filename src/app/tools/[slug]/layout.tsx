@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { getToolBySlug, getRelatedTools, TOOLS } from "@/lib/tools-registry";
 import { Breadcrumbs } from "@/components/layout/breadcrumbs";
 import { RelatedTools } from "@/components/tools/related-tools";
+import { ToolGuide } from "@/components/tools/tool-guide";
 import { ToolFAQ } from "@/components/tools/tool-faq";
 import type { ReactNode } from "react";
 
@@ -98,6 +99,7 @@ export default async function ToolLayout({ children, params }: ToolLayoutProps) 
             {/* Main */}
             <div className="lg:col-span-3 space-y-8 min-w-0">
               {children}
+              <ToolGuide tool={tool} />
             </div>
 
             {/* Sidebar */}

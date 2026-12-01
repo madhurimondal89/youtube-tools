@@ -1,6 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { Home, Wrench, ArrowRight } from "lucide-react";
 import { TOOLS } from "@/lib/tools-registry";
+
+export const metadata: Metadata = {
+  title: "Page Not Found",
+  description: "The requested YouTube tool or page could not be found.",
+  robots: { index: false, follow: true },
+};
 
 const POPULAR_TOOLS = TOOLS.filter((t) => t.popular && !t.comingSoon).slice(0, 6);
 

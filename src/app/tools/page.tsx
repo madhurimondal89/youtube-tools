@@ -12,6 +12,22 @@ export const metadata: Metadata = {
   openGraph: {
     title: "All 60+ YouTube Creator Tools | YT Toolkit Pro",
     description: "The complete collection of 60+ free YouTube tools for creators.",
+    url: `${APP_URL}/tools`,
+    type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "All 60+ YouTube Creator Tools",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "All 60+ YouTube Creator Tools | YT Toolkit Pro",
+    description: "The complete collection of 60+ free YouTube tools for creators.",
+    images: ["/og-image.png"],
   },
 };
 

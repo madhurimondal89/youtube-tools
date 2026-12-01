@@ -93,6 +93,39 @@ export default function ContactPage() {
             </a>
           </div>
         </div>
+
+        {/* Support Guidelines & Frequently Asked Questions */}
+        <div className="rounded-2xl border border-border bg-card p-6 sm:p-8 space-y-5">
+          <h2 className="text-xl font-bold text-foreground">
+            Support Guidelines &amp; Common Questions
+          </h2>
+          <div className="grid sm:grid-cols-2 gap-5 text-xs sm:text-sm text-muted-foreground leading-relaxed">
+            <div className="space-y-1.5">
+              <h3 className="font-semibold text-foreground">Reporting a Broken Tool or Bug</h3>
+              <p>
+                If a specific tool returns an unexpected error or fails to parse a public YouTube URL, please email us with the tool name, the URL you tested, and a brief note on what happened. Most parser issues are resolved within 24 hours.
+              </p>
+            </div>
+            <div className="space-y-1.5">
+              <h3 className="font-semibold text-foreground">API Keys &amp; Privacy</h3>
+              <p>
+                All 60+ tools run without requiring an account. When you connect an optional Google Gemini, OpenRouter, or YouTube Data API key, it stays strictly in your browser&apos;s local storage and is never saved on our servers.
+              </p>
+            </div>
+            <div className="space-y-1.5">
+              <h3 className="font-semibold text-foreground">Requesting Custom Creator Utilities</h3>
+              <p>
+                Need a specialized calculator, SEO audit check, or script template for your channel workflow? Send your suggestion to support@freeyoutubetools.com and our engineering team will review it for upcoming releases.
+              </p>
+            </div>
+            <div className="space-y-1.5">
+              <h3 className="font-semibold text-foreground">Partnerships &amp; Media Inquiries</h3>
+              <p>
+                For sponsorships, creator collaborations, or press inquiries regarding YouTube Creator Toolkit Pro, reach out via email with the subject line &quot;Partnership Inquiry&quot; for a prompt response.
+              </p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   );
