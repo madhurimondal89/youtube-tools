@@ -14,6 +14,7 @@ const POPULAR_TOOLS = TOOLS.filter((t) => t.popular && !t.comingSoon).slice(0, 6
 export default function NotFound() {
   return (
     <div className="min-h-[75dvh] flex items-center justify-center py-16 px-4 sm:px-6">
+      <title>Page Not Found | YT Toolkit Pro</title>
       <div className="max-w-2xl w-full text-center space-y-8">
         <div className="space-y-3">
           <p className="font-mono text-sm font-semibold text-primary">404</p>
